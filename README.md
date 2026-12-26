@@ -136,3 +136,7 @@ runs the offline tests against a simulated game. Four of them need data recorded
 | The build cannot find `SHCDESE.dll` | The Script Extender is not in `BepInEx\plugins\000shcdese` |
 | "Close the game first" | Windows locks the plugin while the game runs |
 | Trades are refused | A market must stand, and the stockpile needs free space |
+
+## Licence
+
+The code in this repository is under the [MIT licence](LICENSE). The game, BepInEx and the Script Extender belong to their owners and have their own terms.
