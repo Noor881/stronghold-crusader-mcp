@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "crusader-player": {
+      "command": "node",
+      "args": ["src/player-server.cjs"]
+    }
+  }
+}

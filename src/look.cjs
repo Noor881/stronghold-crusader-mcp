@@ -1,0 +1,9 @@
+'use strict';
+// Three lines that tell the operator how the war stands. node look.cjs
+const b = require('./bridge-client.cjs'), s = b.state(); if (s.status !== 'PLAYING') { console.log(s.status, s.detail || s.reason || ''); process.exit(); }
+const me = s.players.find(p => p.slot === s.ownSlot), K = s.buildings.find(q => q.id === me.keepId), D = (a, c) => Math.hypot(a.x - c.x, a.y - c.y), M = /BEDOUIN|ARAB_|ARCHER|XBOW|SPEARMAN|PIKEMAN|MACEMAN|SWORDSMAN|KNIGHT|MONK/, c = {}, B = {};
+s.units.filter(u => M.test(u.type)).forEach(u => { const k = u.type.slice(11).replace('BEDOUIN_', '').replace('ARAB_', 'A_'); c[k] = (c[k] || 0) + 1; });
+b.own(s).forEach(q => { const k = q.type.slice(7); if (/QUARRY$|IRON_MINE|WOODCUT|FARM|FLETCH|OXEN|HOVEL|GATE|TOWER|MILL|BAKER/.test(k)) B[k] = (B[k] || 0) + 1; });
+console.log('min', (s.stats.gameTime / 2400).toFixed(1), 'gold', s.gold, 'wood', b.amount(s, 2), 'stone', b.amount(s, 4), 'food', s.stats.totalFood, 'people', s.stats.population + '/' + s.stats.housingCapacity, 'idle', s.stats.peasantsAvailable, 'happy', Math.round(s.popularityRaw / 100), '|', JSON.stringify(c));
+console.log('   ', Object.entries(B).map(([k, v]) => k.replace('CUTTERS_HUT', '').replace('S_WORKSHOP', '') + ' ' + v).join(', '));
+console.log('   ', s.players.filter(p => p.slot !== s.ownSlot).map(p => { const E = [...s.enemies, ...(s.friends || [])], L = E.find(u => u.owner === p.slot && /_LORD$/.test(u.type)), m = E.filter(u => u.owner === p.slot && M.test(u.type)); return p.lord.replace('SK_', '') + ' ' + (L ? m.length + '(' + m.filter(u => D(u, L) < 45).length + ' home) hp' + Math.round(L.health / 1000) + 'k' : 'DEAD'); }).join(' | '), '| enemies within 80 of us:', s.enemies.filter(u => M.test(u.type) && D(u, K) < 80 && s.players.find(p => p.slot === u.owner)?.team !== me.team).length);

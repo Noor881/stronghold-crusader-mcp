@@ -1,0 +1,4 @@
+'use strict';
+// A rich lord buys his bread: keeps the granary stocked and a second granary when the first is full. node pantry.cjs <bread> <seconds>
+const b = require('./bridge-client.cjs'), want = +process.argv[2] || 400, end = Date.now() + (+process.argv[3] || 3600) * 1000;
+(async () => { const S = b.state().session; let said = ''; while (Date.now() < end) { const s = b.state(); if (s.status !== 'PLAYING') { await b.sleep(1500); continue; } if (s.session !== S) break; const have = b.amount(s, 10) ?? 0; if (have < want && s.gold > 3000) { const r = await b.batch(S, Array.from({ length: Math.min(12, Math.ceil((want - have) / 5)) }, () => ['buy', 10, 0])), bad = r.replies.find(x => /^refused/.test(x)) || ''; if (bad && bad !== said) { said = bad; console.log('min', (s.stats.gameTime / 2400).toFixed(1), 'bread', have, bad); } await b.sleep(bad ? 8000 : 700); } else await b.sleep(5000); } })();

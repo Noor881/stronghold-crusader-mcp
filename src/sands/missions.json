@@ -1,0 +1,1209 @@
+[
+ {
+  "trail": 11,
+  "id": 0,
+  "trailName": "The Trail of the Lamb",
+  "name": "A Noble Ally",
+  "map": "IsleOfTears",
+  "target": 50,
+  "prince": 25,
+  "allies": [
+   "Rat"
+  ],
+  "enemies": [
+   "Nomad",
+   "Nomad",
+   "Nomad"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 11,
+  "id": 1,
+  "trailName": "The Trail of the Lamb",
+  "name": "The Beach",
+  "map": "StarfishBay",
+  "target": 60,
+  "prince": 30,
+  "allies": [],
+  "enemies": [
+   "Rat",
+   "Pig",
+   "Sultan",
+   "Kahinah"
+  ],
+  "fairness": 3,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 11,
+  "id": 2,
+  "trailName": "The Trail of the Lamb",
+  "name": "River Island",
+  "map": "TheGreatProvider",
+  "target": 75,
+  "prince": 37.5,
+  "allies": [],
+  "enemies": [
+   "Caliph",
+   "Richard",
+   "Nomad",
+   "Kahinah",
+   "Emir",
+   "Snake",
+   "Nomad"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 11,
+  "id": 3,
+  "trailName": "The Trail of the Lamb",
+  "name": "Bedouin Lands",
+  "map": "HopeSprings",
+  "target": 80,
+  "prince": 40,
+  "allies": [
+   "Richard"
+  ],
+  "enemies": [
+   "Nomad",
+   "Nomad",
+   "Nomad",
+   "Nomad"
+  ],
+  "fairness": 3,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 11,
+  "id": 4,
+  "trailName": "The Trail of the Lamb",
+  "name": "Deadly Alliance",
+  "map": "A Layered Approach",
+  "target": 100,
+  "prince": 50,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Kahinah"
+  ],
+  "fairness": 4,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 0,
+  "trailName": "The Trail of the Goat",
+  "name": "The Grain Basket",
+  "map": "GrainBasket",
+  "target": 80,
+  "prince": 40,
+  "allies": [],
+  "enemies": [
+   "Kahinah",
+   "Rat",
+   "Rat",
+   "Jewel"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 1,
+  "trailName": "The Trail of the Goat",
+  "name": "The Lagoon",
+  "map": "Coastal Warfare",
+  "target": 100,
+  "prince": 50,
+  "allies": [],
+  "enemies": [
+   "Kahinah",
+   "Caliph",
+   "Jewel",
+   "Nomad",
+   "Sentinel"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 2,
+  "trailName": "The Trail of the Goat",
+  "name": "A Whiff of Trouble",
+  "map": "TheCrateredCoast",
+  "target": 70,
+  "prince": 35,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Nomad",
+   "Kahinah",
+   "Saladin"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 3,
+  "trailName": "The Trail of the Goat",
+  "name": "Meeting of Minds",
+  "map": "Convergence",
+  "target": 60,
+  "prince": 30,
+  "allies": [],
+  "enemies": [
+   "Caliph",
+   "Sultan",
+   "Jewel"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 4,
+  "trailName": "The Trail of the Goat",
+  "name": "Rogue Protectors",
+  "map": "Headland",
+  "target": 110,
+  "prince": 55,
+  "allies": [],
+  "enemies": [
+   "Nomad",
+   "Nomad",
+   "Sentinel",
+   "Sentinel"
+  ],
+  "fairness": 2,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 5,
+  "trailName": "The Trail of the Goat",
+  "name": "Simplicity",
+  "map": "TheFavourite",
+  "target": 70,
+  "prince": 35,
+  "allies": [],
+  "enemies": [
+   "Nomad",
+   "Nomad"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 12,
+  "id": 6,
+  "trailName": "The Trail of the Goat",
+  "name": "Island Hopping",
+  "map": "Archipelago",
+  "target": 60,
+  "prince": 30,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Nomad",
+   "Marshal",
+   "Jewel",
+   "Wolf"
+  ],
+  "fairness": 3,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 0,
+  "trailName": "The Trail of the Falcon",
+  "name": "Evenly Matched",
+  "map": "RiftValley",
+  "target": 80,
+  "prince": 40,
+  "allies": [
+   "Rat",
+   "Rat"
+  ],
+  "enemies": [
+   "Sentinel",
+   "Richard",
+   "Jewel"
+  ],
+  "fairness": 5,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 1,
+  "trailName": "The Trail of the Falcon",
+  "name": "Dance of the Desert",
+  "map": "Crater Lake",
+  "target": 80,
+  "prince": 40,
+  "allies": [
+   "Jewel",
+   "Nomad"
+  ],
+  "enemies": [
+   "Richard",
+   "Pig",
+   "Rat",
+   "Sultan",
+   "Nomad"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 2,
+  "trailName": "The Trail of the Falcon",
+  "name": "Sinking Sands",
+  "map": "Marshy Crossroads",
+  "target": 70,
+  "prince": 35,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Wolf",
+   "Sentinel",
+   "Wolf"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 3,
+  "trailName": "The Trail of the Falcon",
+  "name": "With a Little Help",
+  "map": "HopeSprings",
+  "target": 120,
+  "prince": 60,
+  "allies": [
+   "Nomad"
+  ],
+  "enemies": [
+   "Richard",
+   "Frederick",
+   "Sentinel",
+   "Sentinel"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 4,
+  "trailName": "The Trail of the Falcon",
+  "name": "Safe on the Cliffs",
+  "map": "Outcrop",
+  "target": 90,
+  "prince": 45,
+  "allies": [],
+  "enemies": [
+   "Nomad",
+   "Nomad",
+   "Nomad",
+   "Nomad",
+   "Nomad",
+   "Kahinah",
+   "Kahinah"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 5,
+  "trailName": "The Trail of the Falcon",
+  "name": "East Meets West",
+  "map": "TheGreatProvider",
+  "target": 110,
+  "prince": 55,
+  "allies": [
+   "Sultan",
+   "Sultan"
+  ],
+  "enemies": [
+   "Sentinel",
+   "Jewel",
+   "Jewel",
+   "Philip",
+   "Sheriff"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 6,
+  "trailName": "The Trail of the Falcon",
+  "name": "Fire Mountain",
+  "map": "CrowdedIsland",
+  "target": 120,
+  "prince": 60,
+  "allies": [],
+  "enemies": [
+   "Caliph",
+   "Caliph",
+   "Kahinah"
+  ],
+  "fairness": 5,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 7,
+  "trailName": "The Trail of the Falcon",
+  "name": "The Desert's Wrath",
+  "map": "IsleofTears",
+  "target": 70,
+  "prince": 35,
+  "allies": [
+   "Rat"
+  ],
+  "enemies": [
+   "Nomad",
+   "Caliph",
+   "Wazir",
+   "Kahinah"
+  ],
+  "fairness": 3,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 13,
+  "id": 8,
+  "trailName": "The Trail of the Falcon",
+  "name": "No Escape",
+  "map": "The Spine",
+  "target": 80,
+  "prince": 40,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Saladin",
+   "Snake",
+   "Kahinah",
+   "Snake"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 0,
+  "trailName": "The Trail of the Leopard",
+  "name": "A Glimmer of Hope",
+  "map": "GrainBasket",
+  "target": 110,
+  "prince": 55,
+  "allies": [
+   "Emir"
+  ],
+  "enemies": [
+   "Richard",
+   "Wolf",
+   "Sentinel",
+   "Saladin",
+   "Kahinah"
+  ],
+  "fairness": 2,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 1,
+  "trailName": "The Trail of the Leopard",
+  "name": "Eye of the Storm",
+  "map": "Snakehead",
+  "target": 60,
+  "prince": 30,
+  "allies": [],
+  "enemies": [
+   "Nomad",
+   "Caliph",
+   "Saladin",
+   "Kahinah",
+   "Nomad",
+   "Kahinah",
+   "Nomad"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 2,
+  "trailName": "The Trail of the Leopard",
+  "name": "Wolf Pack",
+  "map": "Coastal Warfare",
+  "target": 80,
+  "prince": 40,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Rat",
+   "Nomad",
+   "Snake",
+   "Wolf"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 3,
+  "trailName": "The Trail of the Leopard",
+  "name": "Sandpiper River",
+  "map": "Two Rivers",
+  "target": 90,
+  "prince": 45,
+  "allies": [
+   "Rat",
+   "Rat",
+   "Rat"
+  ],
+  "enemies": [
+   "Saladin",
+   "Caliph",
+   "Nomad",
+   "Kahinah"
+  ],
+  "fairness": 5,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 4,
+  "trailName": "The Trail of the Leopard",
+  "name": "Nowhere To Hide",
+  "map": "TheCrateredCoast",
+  "target": 120,
+  "prince": 60,
+  "allies": [],
+  "enemies": [
+   "Kahinah",
+   "Nomad",
+   "Wazir",
+   "Sultan"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 5,
+  "trailName": "The Trail of the Leopard",
+  "name": "Beauty and the Beasts",
+  "map": "Cramped Crossing",
+  "target": 80,
+  "prince": 40,
+  "allies": [],
+  "enemies": [
+   "Sentinel",
+   "Jewel",
+   "Jewel",
+   "Pig"
+  ],
+  "fairness": 3,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 6,
+  "trailName": "The Trail of the Leopard",
+  "name": "No Hope of Rescue",
+  "map": "Archipelago",
+  "target": 100,
+  "prince": 50,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Wolf",
+   "Richard",
+   "Sentinel",
+   "Jewel",
+   "Nomad",
+   "Kahinah"
+  ],
+  "fairness": 3,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 7,
+  "trailName": "The Trail of the Leopard",
+  "name": "Divided",
+  "map": "TheGreatDivide",
+  "target": 80,
+  "prince": 40,
+  "allies": [
+   "Pig"
+  ],
+  "enemies": [
+   "Nomad",
+   "Rat",
+   "Snake",
+   "Rat"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 8,
+  "trailName": "The Trail of the Leopard",
+  "name": "The Ancient Regime",
+  "map": "Rocky Falls",
+  "target": 70,
+  "prince": 35,
+  "allies": [],
+  "enemies": [
+   "Richard",
+   "Marshal",
+   "Jewel"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 9,
+  "trailName": "The Trail of the Leopard",
+  "name": "The Desert's Revenge",
+  "map": "Headland",
+  "target": 60,
+  "prince": 30,
+  "allies": [],
+  "enemies": [
+   "Kahinah",
+   "Caliph",
+   "Saladin",
+   "Nizar"
+  ],
+  "fairness": 3,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 14,
+  "id": 10,
+  "trailName": "The Trail of the Leopard",
+  "name": "Worlds End",
+  "map": "WorldsEnd",
+  "target": 140,
+  "prince": 70,
+  "allies": [
+   "Nomad"
+  ],
+  "enemies": [
+   "Richard",
+   "Jewel",
+   "Philip",
+   "Sheriff",
+   "Sentinel",
+   "Frederick"
+  ],
+  "fairness": 5,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 0,
+  "trailName": "The Trail of the Jackal",
+  "name": "Runt of the Litter",
+  "map": "Outreach",
+  "target": 50,
+  "prince": 25,
+  "allies": [],
+  "enemies": [
+   "Pig",
+   "Canary",
+   "Rat"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 1,
+  "trailName": "The Trail of the Jackal",
+  "name": "Crocs in the Marsh",
+  "map": "Marshy Crossroads",
+  "target": 50,
+  "prince": 25,
+  "allies": [],
+  "enemies": [
+   "Crocodile",
+   "Crocodile",
+   "Trader",
+   "Emir"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 2,
+  "trailName": "The Trail of the Jackal",
+  "name": "Island Chain",
+  "map": "IslandsInTheStream",
+  "target": 70,
+  "prince": 35,
+  "allies": [],
+  "enemies": [
+   "Trader",
+   "Trader",
+   "Canary",
+   "Snake"
+  ],
+  "fairness": 4,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 3,
+  "trailName": "The Trail of the Jackal",
+  "name": "An Oppressive Advance",
+  "map": "Outcrop",
+  "target": 110,
+  "prince": 55,
+  "allies": [],
+  "enemies": [
+   "Richard",
+   "Canary",
+   "Canary",
+   "Trader",
+   "Trader",
+   "Kahinah",
+   "Caliph"
+  ],
+  "fairness": 3,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 4,
+  "trailName": "The Trail of the Jackal",
+  "name": "The Trident",
+  "map": "TheTrident",
+  "target": 120,
+  "prince": 60,
+  "allies": [],
+  "enemies": [
+   "Jewel",
+   "Jewel",
+   "Nomad"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 5,
+  "trailName": "The Trail of the Jackal",
+  "name": "Rising Tensions",
+  "map": "Crater Lake",
+  "target": 180,
+  "prince": 90,
+  "allies": [],
+  "enemies": [
+   "Wolf",
+   "Wolf",
+   "Saladin",
+   "Canary",
+   "Trader",
+   "Kahinah",
+   "Jewel"
+  ],
+  "fairness": 3,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 6,
+  "trailName": "The Trail of the Jackal",
+  "name": "Trade Routes",
+  "map": "CanalNetwork",
+  "target": 90,
+  "prince": 45,
+  "allies": [],
+  "enemies": [
+   "Crocodile",
+   "Crocodile",
+   "Trader",
+   "Frederick",
+   "Sentinel",
+   "Saladin"
+  ],
+  "fairness": 5,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 7,
+  "trailName": "The Trail of the Jackal",
+  "name": "Sibling Rivalry",
+  "map": "TheGreatDivide",
+  "target": 50,
+  "prince": 25,
+  "allies": [
+   "Canary"
+  ],
+  "enemies": [
+   "Sheriff",
+   "Rat",
+   "Philip",
+   "Wazir"
+  ],
+  "fairness": 5,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 15,
+  "id": 8,
+  "trailName": "The Trail of the Jackal",
+  "name": "The Impasse",
+  "map": "The Impasse",
+  "target": 190,
+  "prince": 95,
+  "allies": [],
+  "enemies": [
+   "Trader",
+   "Trader",
+   "Canary",
+   "Nizar",
+   "Crocodile"
+  ],
+  "fairness": 5,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 0,
+  "trailName": "The Trail of the Cobra",
+  "name": "The Lionesses' Prey",
+  "map": "A Layered Approach",
+  "target": 45,
+  "prince": 22.5,
+  "allies": [],
+  "enemies": [
+   "Lioness",
+   "Lioness"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 200,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 1,
+  "trailName": "The Trail of the Cobra",
+  "name": "Battle for the Ages",
+  "map": "OldWounds",
+  "target": 105,
+  "prince": 52.5,
+  "allies": [],
+  "enemies": [
+   "Lioness",
+   "Sergeant",
+   "Abbot",
+   "Sentinel"
+  ],
+  "fairness": 4,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 0
+  }
+ },
+ {
+  "trail": 16,
+  "id": 2,
+  "trailName": "The Trail of the Cobra",
+  "name": "A Generous Ally",
+  "map": "RiftValley",
+  "target": 100,
+  "prince": 50,
+  "allies": [
+   "Trader"
+  ],
+  "enemies": [
+   "Crocodile",
+   "Pig",
+   "Sentinel"
+  ],
+  "fairness": 5,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 0,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 3,
+  "trailName": "The Trail of the Cobra",
+  "name": "Red River",
+  "map": "FerricFlow",
+  "target": 100,
+  "prince": 50,
+  "allies": [
+   "Kahinah"
+  ],
+  "enemies": [
+   "Trader",
+   "Caliph",
+   "Wazir",
+   "Saladin"
+  ],
+  "fairness": 5,
+  "goods": 1,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 0,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 4,
+  "trailName": "The Trail of the Cobra",
+  "name": "Noisy Neighbours",
+  "map": "Convergence",
+  "target": 80,
+  "prince": 40,
+  "allies": [],
+  "enemies": [
+   "Sergeant",
+   "Canary",
+   "Richard",
+   "Kahinah",
+   "Saladin"
+  ],
+  "fairness": 3,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 5,
+  "trailName": "The Trail of the Cobra",
+  "name": "The Expanse",
+  "map": "EndlessSands",
+  "target": 80,
+  "prince": 40,
+  "allies": [
+   "Rat",
+   "Canary"
+  ],
+  "enemies": [
+   "Sergeant",
+   "Nizar",
+   "Crocodile",
+   "Frederick"
+  ],
+  "fairness": 4,
+  "goods": 3,
+  "limits": {
+   "barracks": 0,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 6,
+  "trailName": "The Trail of the Cobra",
+  "name": "Unevenly Matched",
+  "map": "StarfishBay",
+  "target": 50,
+  "prince": 25,
+  "allies": [],
+  "enemies": [
+   "Richard",
+   "Philip",
+   "Caliph",
+   "Snake"
+  ],
+  "fairness": 5,
+  "goods": 2,
+  "limits": {
+   "barracks": 0,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ },
+ {
+  "trail": 16,
+  "id": 7,
+  "trailName": "The Trail of the Cobra",
+  "name": "Head of the Valley",
+  "map": "HeadOfTheValley",
+  "target": 90,
+  "prince": 45,
+  "allies": [],
+  "enemies": [
+   "Lioness",
+   "Lioness",
+   "Jewel",
+   "Richard",
+   "Snake"
+  ],
+  "fairness": 4,
+  "goods": 2,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 0
+  }
+ },
+ {
+  "trail": 16,
+  "id": 8,
+  "trailName": "The Trail of the Cobra",
+  "name": "A Pressing Calamity",
+  "map": "CanyonRidge",
+  "target": 120,
+  "prince": 60,
+  "allies": [],
+  "enemies": [
+   "Nomad",
+   "Crocodile",
+   "Crocodile",
+   "Sergeant",
+   "Lioness",
+   "Trader",
+   "Sultan"
+  ],
+  "fairness": 4,
+  "goods": 3,
+  "limits": {
+   "barracks": 255,
+   "mercenaries": 255,
+   "stockade": 255
+  }
+ }
+]

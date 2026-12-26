@@ -1,0 +1,17 @@
+# built or downloaded
+*.dll
+node_modules/
+# written while playing, or read out of your own game
+src/units.json
+src/known-fords.json
+src/assembly.json
+src/breach-point.json
+src/coverage-report.json
+src/lords.json
+src/lords-behaviour*
+src/rehearsal/
+src/crash-*/
+src/evidence-*
+*.log
+*.bak
+.claude/settings.local.json
